@@ -1,0 +1,10 @@
+.chat-box {
+  width: 400px;
+  margin: auto;
+  padding: 10px;
+}
+#chat {
+  height: 300px;
+  overflow-y: scroll;
+  border: 1px solid #ccc;
+}

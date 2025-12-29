@@ -1,0 +1,21 @@
+{
+  "fees": {
+    "keywords": ["fee", "fees", "payment", "pay", "paid", "cost", "amount"],
+    "response": "The semester fee is Rs. 45,000."
+  },
+
+  "admission": {
+    "keywords": ["admission", "apply", "application", "join"],
+    "response": "Admissions open in June through the official college website."
+  },
+
+  "exam": {
+    "keywords": ["exam", "timetable", "schedule", "test"],
+    "response": "Exam timetable is available on the student portal."
+  },
+
+  "hostel": {
+    "keywords": ["hostel", "accommodation", "stay"],
+    "response": "Hostel facilities are available for both boys and girls."
+  }
+}
